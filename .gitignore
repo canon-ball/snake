@@ -1,0 +1,4 @@
+snake
+src/*.o
+tests/test_game
+
